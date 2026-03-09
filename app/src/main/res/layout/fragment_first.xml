@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background"
+    tools:context=".FirstFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/text_player_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_low"
+            android:textStyle="bold"
+            tools:text="Player ID: p-xxx" />
+
+        <TextView
+            android:id="@+id/text_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_status_chip"
+            android:padding="10dp"
+            android:textColor="@color/text_high"
+            tools:text="Please choose Create Room or Join Room" />
+
+        <LinearLayout
+            android:id="@+id/row_language"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/button_lang_en"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:minWidth="0dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="@string/language_en"
+                android:textColor="@color/text_high" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/button_lang_zh"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:minWidth="0dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="@string/language_zh"
+                android:textColor="@color/text_high" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/section_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/text_result_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_success"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                tools:text="Brilliant win" />
+
+            <TextView
+                android:id="@+id/text_result_subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/text_normal"
+                android:textSize="14sp"
+                tools:text="Your read was perfect. Reward is on the way." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/section_home"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/button_create_house"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:minWidth="0dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="@string/create_house"
+                android:textColor="@color/text_high" />
+
+            <Space
+                android:layout_width="10dp"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/button_join_house"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:minWidth="0dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="@string/join_house"
+                android:textColor="@color/text_high" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/text_rules"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_panel_card"
+            android:padding="12dp"
+            android:text="@string/game_rules"
+            android:textColor="@color/text_low"
+            android:textSize="13sp"
+            tools:text="Rules..." />
+
+        <LinearLayout
+            android:id="@+id/section_join"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_panel_card"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/input_house_id"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_house_id"
+                    android:inputType="text"
+                    android:textColor="@color/text_success"
+                    android:textColorHint="@color/text_success" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/button_join_by_id"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:minWidth="0dp"
+                    android:background="@drawable/bg_button_primary"
+                    android:text="@string/join_by_id"
+                    android:textColor="@color/text_high" />
+
+                <Space
+                    android:layout_width="8dp"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/button_join_random"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:minWidth="0dp"
+                    android:background="@drawable/bg_button_primary"
+                    android:text="@string/join_random_house"
+                    android:textColor="@color/text_high" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/section_riddle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_panel_card"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/text_required_deposit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_normal"
+                tools:text="Room deposit: 0.1 SOL" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/input_riddle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_riddle"
+                    android:inputType="text"
+                    android:textColor="@color/text_success"
+                    android:textColorHint="@color/text_success" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/button_confirm_riddle"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:minWidth="0dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="@string/confirm_riddle"
+                android:textColor="@color/text_high" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/section_deposit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_panel_card"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/input_layout_deposit_amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/input_deposit_amount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_deposit_amount"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/text_success"
+                    android:textColorHint="@color/text_success" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/button_confirm_deposit_and_pay"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:minWidth="0dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="@string/confirm_deposit_and_pay"
+                android:textColor="@color/text_high" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/section_in_game"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_panel_card"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/text_turn_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_normal"
+                tools:text="Your turn" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/input_guess"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_guess"
+                    android:inputType="text"
+                    android:textColor="@color/text_success"
+                    android:textColorHint="@color/text_success" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/button_submit_guess"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:minWidth="0dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="@string/submit_guess"
+                android:textColor="@color/text_high" />
+
+            <TextView
+                android:id="@+id/text_guess_feedback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/text_normal"
+                tools:text="Result will appear here" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/text_house_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/text_normal"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:text="House ID: abc" />
+
+        <Button
+            android:id="@+id/button_refresh_house"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:minWidth="0dp"
+            android:background="@drawable/bg_button_primary"
+            android:text="@string/refresh_state"
+            android:textColor="@color/text_normal"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/button_exit_house"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:minWidth="0dp"
+            android:background="@drawable/bg_button_primary"
+            android:text="@string/exit_room"
+            android:textColor="@color/text_critical"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/text_house_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_panel_card"
+            android:fontFamily="monospace"
+            android:padding="12dp"
+            android:textColor="@color/text_low"
+            android:textSize="12sp"
+            tools:text="state" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

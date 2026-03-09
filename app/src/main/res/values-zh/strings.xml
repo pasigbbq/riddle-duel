@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">谜斗</string>
+    <string name="first_fragment_label">房间</string>
+    <string name="second_fragment_label">第二页</string>
+    <string name="action_settings">设置</string>
+
+    <string name="language_en">EN</string>
+    <string name="language_zh">中文</string>
+
+    <string name="hint_house_id">输入房间号</string>
+    <string name="hint_deposit_amount">押金金额 (SOL)</string>
+    <string name="hint_riddle">输入你的谜题单词</string>
+    <string name="hint_guess">输入谜底，或输入“是不是一种食物”来获得确认</string>
+
+    <string name="create_house">创建房间</string>
+    <string name="join_house">加入房间</string>
+    <string name="join_by_id">加入指定房间</string>
+    <string name="join_random_house">随机加入房间</string>
+    <string name="confirm_riddle">确认谜题</string>
+    <string name="confirm_payment">确认支付</string>
+    <string name="confirm_deposit_and_pay">确认押金并支付</string>
+    <string name="confirm_payment_with_amount">支付 %1$s SOL</string>
+    <string name="confirm_deposit_and_pay_with_amount">确认并支付 %1$s SOL</string>
+    <string name="submit_guess">提交猜测</string>
+    <string name="refresh_state">刷新状态</string>
+    <string name="exit_room">退出房间</string>
+
+    <string name="waiting_other_player">等待另一位玩家完成加入流程...</string>
+    <string name="status_waiting_player2_join">等待另一位玩家加入房间...</string>
+    <string name="status_idle">请选择“创建房间”或“加入房间”</string>
+    <string name="status_deposit_confirmed">押金确认成功</string>
+    <string name="status_game_starting_soon">押金确认成功，游戏马上开始...</string>
+    <string name="status_wait_chain_confirming">等待链上确认中...（%1$d/20）</string>
+    <string name="status_confirm_timeout">押金自动确认超时，请稍后刷新</string>
+    <string name="status_joining_house">正在加入房间...</string>
+    <string name="status_join_success_set_riddle">加入成功，请先设置谜题</string>
+    <string name="status_random_matching">正在随机匹配房间...</string>
+    <string name="status_random_match_success_set_riddle">匹配成功，请先设置谜题</string>
+    <string name="status_validating_riddle">正在校验谜题...</string>
+    <string name="status_riddle_valid_set_deposit">谜题通过，请设置押金并支付</string>
+    <string name="status_riddle_valid_confirm_payment">谜题通过，请确认支付</string>
+    <string name="status_creating_house">创建房间中...</string>
+    <string name="status_house_created_submitting_riddle">房间创建成功，提交谜题中...</string>
+    <string name="status_submitting_riddle">提交谜题中...</string>
+    <string name="status_preparing_payment">准备支付请求...</string>
+    <string name="status_payment_link_failed">支付链接生成失败</string>
+    <string name="status_wallet_opened_complete_payment">已拉起钱包，请完成支付</string>
+    <string name="status_wallet_not_found">未检测到可用钱包应用</string>
+    <string name="status_network_error">网络错误</string>
+    <string name="status_exiting_room">正在退出房间...</string>
+    <string name="status_room_exited">已退出房间</string>
+    <string name="status_auto_exit_after_result">本局已结束，即将自动退出房间...</string>
+    <string name="status_your_turn">轮到你猜了</string>
+    <string name="status_other_turn">对手正在猜</string>
+    <string name="status_guess_submitting">提交猜测中...</string>
+    <string name="status_guess_correct">猜对了！你赢了。</string>
+    <string name="status_guess_wrong">猜错了，回合已切换。</string>
+    <string name="status_guess_yes">后端回复：是</string>
+    <string name="status_guess_no">后端回复：否</string>
+    <string name="status_result_win">你已获胜，奖励发放中。</string>
+    <string name="status_result_lose">本局结束，对手先猜中了你的谜题。</string>
+    <string name="result_win_title">精彩获胜</string>
+    <string name="result_win_subtitle">你的推理和节奏都很到位，奖励正在发放。</string>
+    <string name="result_lose_title">这局惜败</string>
+    <string name="result_lose_subtitle">你已经很接近了，再来一局完成反击。</string>
+
+    <string name="msg_enter_house_id">请输入房间号</string>
+    <string name="msg_enter_riddle">请先输入谜题</string>
+    <string name="msg_invalid_deposit">押金金额无效</string>
+    <string name="msg_set_riddle_first">请先设置谜题</string>
+    <string name="msg_house_id_missing">房间号缺失</string>
+    <string name="msg_house_id_empty">房间号为空</string>
+    <string name="msg_install_solana_wallet">请安装支持 Solana Pay 的钱包</string>
+    <string name="msg_enter_guess">请输入你的猜测</string>
+    <string name="msg_not_your_turn">还没轮到你</string>
+
+    <string name="required_deposit_label">本房间押金：%1$s SOL</string>
+    <string name="house_id_label">房间号：%1$s</string>
+    <string name="game_started">游戏已开始</string>
+    <string name="player_id_label">玩家ID：%1$s</string>
+
+    <string name="error_request_failed_http">请求失败（HTTP %1$d）</string>
+
+    <string name="state_house_id">houseId: </string>
+    <string name="state_status">status: </string>
+    <string name="state_deposit_amount_sol">depositAmountSol: </string>
+    <string name="state_p1_deposit_confirmed">player1DepositConfirmed: </string>
+    <string name="state_p2_deposit_confirmed">player2DepositConfirmed: </string>
+    <string name="state_award_status">awardStatus: </string>
+    <string name="error_riddle_not_meaningful">请选择有意义的谜题单词</string>
+    <string name="error_riddle_single_word">只能输入一个单词</string>
+    <string name="error_no_available_house">当前没有可加入的房间</string>
+    <string name="error_deposit_mismatch_retry">检测到押金不一致，请重新创建或加入房间</string>
+    <string name="error_active_room_in_progress">你已在一个房间中，请先完成或退出当前房间</string>
+    <string name="error_player_not_in_room_reset">房间成员状态已变化，会话已重置，请重新加入</string>
+    <string name="error_auto_confirm_failed_retry">链上确认临时异常，正在重试...</string>
+    <string name="error_rpc_rate_limited_retry">链上RPC繁忙，正在重试...</string>
+    <string name="game_rules">玩法规则：\n1. 创建房间：先校验单词谜题，再设置押金并支付。\n2. 加入房间：按房间号或随机加入，设置谜题并按房间押金支付。\n3. 双方押金确认后自动开始游戏。\n4. 猜谜阶段可直接猜答案，也可提交是/否问题。\n5. 后端通过 DeepSeek 判定并同步展示双方问答记录。\n6. 胜者获得总押金的 80%%（后端自动发奖）。</string>
+</resources>

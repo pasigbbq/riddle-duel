@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Riddle Duel</string>
+    <string name="first_fragment_label">Room</string>
+    <string name="second_fragment_label">Second</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="language_en">EN</string>
+    <string name="language_zh">中文</string>
+
+    <string name="hint_house_id">Enter House ID</string>
+    <string name="hint_deposit_amount">Deposit Amount (SOL)</string>
+    <string name="hint_riddle">Enter your riddle word</string>
+    <string name="hint_guess">Enter the answer, or ask like: \"Is it a kind of food?\"</string>
+
+    <string name="create_house">Create Room</string>
+    <string name="join_house">Join Room</string>
+    <string name="join_by_id">Join by ID</string>
+    <string name="join_random_house">Random Join</string>
+    <string name="confirm_riddle">Confirm Riddle</string>
+    <string name="confirm_payment">Confirm Payment</string>
+    <string name="confirm_deposit_and_pay">Confirm Deposit &amp; Pay</string>
+    <string name="confirm_payment_with_amount">Pay %1$s SOL</string>
+    <string name="confirm_deposit_and_pay_with_amount">Confirm &amp; Pay %1$s SOL</string>
+    <string name="submit_guess">Submit Guess</string>
+    <string name="refresh_state">Refresh State</string>
+    <string name="exit_room">Exit Room</string>
+
+    <string name="waiting_other_player">Waiting for the other player to complete join flow...</string>
+    <string name="status_waiting_player2_join">Waiting for another player to join this room...</string>
+    <string name="status_idle">Please choose \"Create Room\" or \"Join Room\"</string>
+    <string name="status_deposit_confirmed">Deposit confirmed</string>
+    <string name="status_game_starting_soon">Deposit confirmed. Game is starting soon...</string>
+    <string name="status_wait_chain_confirming">Waiting on-chain confirmation... (%1$d/20)</string>
+    <string name="status_confirm_timeout">Deposit auto-confirm timeout. Please refresh later.</string>
+    <string name="status_joining_house">Joining room...</string>
+    <string name="status_join_success_set_riddle">Joined. Please set your riddle.</string>
+    <string name="status_random_matching">Matching random room...</string>
+    <string name="status_random_match_success_set_riddle">Matched. Please set your riddle.</string>
+    <string name="status_validating_riddle">Validating riddle...</string>
+    <string name="status_riddle_valid_set_deposit">Riddle accepted. Please set deposit and pay.</string>
+    <string name="status_riddle_valid_confirm_payment">Riddle accepted. Please confirm payment.</string>
+    <string name="status_creating_house">Creating room...</string>
+    <string name="status_house_created_submitting_riddle">Room created, submitting riddle...</string>
+    <string name="status_submitting_riddle">Submitting riddle...</string>
+    <string name="status_preparing_payment">Preparing payment request...</string>
+    <string name="status_payment_link_failed">Failed to generate payment link</string>
+    <string name="status_wallet_opened_complete_payment">Wallet opened. Please complete payment.</string>
+    <string name="status_wallet_not_found">No wallet app found</string>
+    <string name="status_network_error">Network error</string>
+    <string name="status_exiting_room">Exiting room...</string>
+    <string name="status_room_exited">Exited room</string>
+    <string name="status_auto_exit_after_result">Game ended. Exiting room shortly...</string>
+    <string name="status_your_turn">Your turn to guess</string>
+    <string name="status_other_turn">Opponent is guessing</string>
+    <string name="status_guess_submitting">Submitting guess...</string>
+    <string name="status_guess_correct">Correct! You win.</string>
+    <string name="status_guess_wrong">Wrong, turn switched.</string>
+    <string name="status_guess_yes">Answer: Yes</string>
+    <string name="status_guess_no">Answer: No</string>
+    <string name="status_result_win">Victory secured. Reward distribution in progress.</string>
+    <string name="status_result_lose">Round ended. Opponent solved your riddle first.</string>
+    <string name="result_win_title">Outstanding win</string>
+    <string name="result_win_subtitle">Sharp logic and timing. Your payout is being prepared.</string>
+    <string name="result_lose_title">Tough round</string>
+    <string name="result_lose_subtitle">Good fight. Reset and challenge again for a comeback.</string>
+
+    <string name="msg_enter_house_id">Please enter house ID</string>
+    <string name="msg_enter_riddle">Please enter riddle first</string>
+    <string name="msg_invalid_deposit">Invalid deposit amount</string>
+    <string name="msg_set_riddle_first">Please set riddle first</string>
+    <string name="msg_house_id_missing">House ID missing</string>
+    <string name="msg_house_id_empty">House ID is empty</string>
+    <string name="msg_install_solana_wallet">Please install a Solana Pay wallet app</string>
+    <string name="msg_enter_guess">Please enter your guess</string>
+    <string name="msg_not_your_turn">Not your turn yet</string>
+
+    <string name="required_deposit_label">Room deposit: %1$s SOL</string>
+    <string name="house_id_label">House ID: %1$s</string>
+    <string name="game_started">Game started</string>
+    <string name="player_id_label">Player ID: %1$s</string>
+
+    <string name="error_request_failed_http">Request failed (HTTP %1$d)</string>
+
+    <string name="state_house_id">houseId: </string>
+    <string name="state_status">status: </string>
+    <string name="state_deposit_amount_sol">depositAmountSol: </string>
+    <string name="state_p1_deposit_confirmed">player1DepositConfirmed: </string>
+    <string name="state_p2_deposit_confirmed">player2DepositConfirmed: </string>
+    <string name="state_award_status">awardStatus: </string>
+    <string name="error_riddle_not_meaningful">Please choose a meaningful riddle word</string>
+    <string name="error_riddle_single_word">Riddle must be a single word</string>
+    <string name="error_no_available_house">No available room found</string>
+    <string name="error_deposit_mismatch_retry">Deposit mismatch detected. Please retry creating/joining room.</string>
+    <string name="error_active_room_in_progress">You are already in a room. Finish or exit current room first.</string>
+    <string name="error_player_not_in_room_reset">Room membership changed. Session reset, please rejoin.</string>
+    <string name="error_auto_confirm_failed_retry">Temporary chain confirmation error, retrying...</string>
+    <string name="error_rpc_rate_limited_retry">Blockchain RPC is busy, retrying...</string>
+    <string name="game_rules">Game Rules:\n1. Create Room: validate a single-word riddle, set deposit, pay.\n2. Join Room: join by ID or random, set riddle, pay required deposit.\n3. Game starts automatically after both deposits are confirmed.\n4. In game, you can submit direct guesses or yes/no-style questions.\n5. Backend validates answers with DeepSeek and shows shared history to both players.\n6. Winner receives 80%% of total deposits (backend payout).</string>
+</resources>
